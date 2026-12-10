@@ -1,0 +1,9 @@
+{
+  "name": "lean",
+  "version": "0.1.0",
+  "description": "Least code that fully works, without trading away error handling, validation, boundary cases, security or tests: rules plus a guard on every edit and a done-gate.",
+  "license": "AGPL-3.0-only",
+  "author": { "name": "Sanvij Tech" },
+  "repository": "https://github.com/sanvijtech/claude-lean",
+  "keywords": ["code-quality", "minimal", "error-handling", "testing", "tokens", "hooks"]
+}

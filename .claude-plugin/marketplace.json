@@ -1,0 +1,13 @@
+{
+  "name": "claude-lean",
+  "owner": {
+    "name": "Sanvij Tech"
+  },
+  "plugins": [
+    {
+      "name": "lean",
+      "source": "./",
+      "description": "Least code that fully works, without trading away error handling, validation, boundary cases, security or tests: rules plus a guard on every edit and a done-gate."
+    }
+  ]
+}
